@@ -1,0 +1,300 @@
+{
+  "uji_noise": [
+    {
+      "noise": 0.0,
+      "akurasi_4kelas": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0,
+      "porsi_hitl": 0.0,
+      "benign_terblokir": 0.0,
+      "serangan_terblokir": 1.0
+    },
+    {
+      "noise": 0.25,
+      "akurasi_4kelas": 0.8838,
+      "precision": 0.9467,
+      "recall": 0.9699,
+      "f1": 0.9582,
+      "fpr": 0.1638,
+      "porsi_hitl": 0.0671,
+      "benign_terblokir": 0.138,
+      "serangan_terblokir": 0.8891
+    },
+    {
+      "noise": 0.5,
+      "akurasi_4kelas": 0.729,
+      "precision": 0.8907,
+      "recall": 0.938,
+      "f1": 0.9137,
+      "fpr": 0.3454,
+      "porsi_hitl": 0.0824,
+      "benign_terblokir": 0.2586,
+      "serangan_terblokir": 0.8571
+    },
+    {
+      "noise": 1.0,
+      "akurasi_4kelas": 0.5722,
+      "precision": 0.8427,
+      "recall": 0.9057,
+      "f1": 0.8731,
+      "fpr": 0.5072,
+      "porsi_hitl": 0.0956,
+      "benign_terblokir": 0.3832,
+      "serangan_terblokir": 0.8196
+    }
+  ],
+  "uji_batas_soar": [
+    {
+      "ip": "172.20.9.1",
+      "skor": 0.3,
+      "aksi": "LOG_ONLY"
+    },
+    {
+      "ip": "172.20.9.2",
+      "skor": 0.45,
+      "aksi": "ESCALATE_HITL"
+    },
+    {
+      "ip": "172.20.9.3",
+      "skor": 0.6,
+      "aksi": "ESCALATE_HITL"
+    },
+    {
+      "ip": "172.20.9.4",
+      "skor": 0.77,
+      "aksi": "ESCALATE_HITL"
+    },
+    {
+      "ip": "172.20.9.5",
+      "skor": 0.78,
+      "aksi": "BLOCK_IP_FIREWALL"
+    },
+    {
+      "ip": "10.0.0.1",
+      "skor": 1.0,
+      "aksi": "WHITELISTED_BYPASS"
+    }
+  ],
+  "uji_noise_0_5": {
+    "per_kelas": {
+      "BENIGN": {
+        "tepat_kelas": 0.6546,
+        "terdeteksi_serangan": 0.3454
+      },
+      "PORT_SCAN": {
+        "tepat_kelas": 0.9216,
+        "terdeteksi_serangan": 0.9954
+      },
+      "BRUTE_FORCE": {
+        "tepat_kelas": 0.9098,
+        "terdeteksi_serangan": 0.9852
+      },
+      "EVASION_SLOW_RATE": {
+        "tepat_kelas": 0.4302,
+        "terdeteksi_serangan": 0.8334
+      }
+    },
+    "ambang": [
+      {
+        "ambang_blokir": 0.78,
+        "benign_terblokir": 0.2586,
+        "serangan_terblokir": 0.8571,
+        "porsi_hitl": 0.0824
+      },
+      {
+        "ambang_blokir": 0.85,
+        "benign_terblokir": 0.1756,
+        "serangan_terblokir": 0.7962,
+        "porsi_hitl": 0.1488
+      },
+      {
+        "ambang_blokir": 0.9,
+        "benign_terblokir": 0.105,
+        "serangan_terblokir": 0.7537,
+        "porsi_hitl": 0.1984
+      },
+      {
+        "ambang_blokir": 0.95,
+        "benign_terblokir": 0.0546,
+        "serangan_terblokir": 0.6762,
+        "porsi_hitl": 0.2691
+      }
+    ]
+  },
+  "uji_optimasi": [
+    {
+      "pohon": 10,
+      "kedalaman": 8,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.9047,
+      "fpr_noise_0_5": 0.3722,
+      "latensi_median_ms": 0.423
+    },
+    {
+      "pohon": 25,
+      "kedalaman": 8,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.9047,
+      "fpr_noise_0_5": 0.415,
+      "latensi_median_ms": 0.87
+    },
+    {
+      "pohon": 50,
+      "kedalaman": 8,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.9149,
+      "fpr_noise_0_5": 0.3432,
+      "latensi_median_ms": 1.611
+    },
+    {
+      "pohon": 100,
+      "kedalaman": 4,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.9152,
+      "fpr_noise_0_5": 0.3362,
+      "latensi_median_ms": 3.129
+    },
+    {
+      "pohon": 100,
+      "kedalaman": 8,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.915,
+      "fpr_noise_0_5": 0.3354,
+      "latensi_median_ms": 3.116
+    },
+    {
+      "pohon": 100,
+      "kedalaman": 12,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.915,
+      "fpr_noise_0_5": 0.3354,
+      "latensi_median_ms": 3.113
+    },
+    {
+      "pohon": 200,
+      "kedalaman": 8,
+      "f1_bersih": 1.0,
+      "f1_noise_0_5": 0.9184,
+      "fpr_noise_0_5": 0.3498,
+      "latensi_median_ms": 6.116
+    }
+  ],
+  "uji_skenario": {
+    "BENIGN": {
+      "dikirim": 25,
+      "ditolak": 0,
+      "dinilai": 25,
+      "terdeteksi": 0,
+      "kelas_tepat": 25,
+      "diblokir": 0
+    },
+    "PORT_SCAN": {
+      "dikirim": 25,
+      "ditolak": 8,
+      "dinilai": 17,
+      "terdeteksi": 17,
+      "kelas_tepat": 17,
+      "diblokir": 17
+    },
+    "BRUTE_FORCE": {
+      "dikirim": 25,
+      "ditolak": 9,
+      "dinilai": 16,
+      "terdeteksi": 16,
+      "kelas_tepat": 16,
+      "diblokir": 16
+    },
+    "EVASION_SLOW_RATE": {
+      "dikirim": 25,
+      "ditolak": 17,
+      "dinilai": 8,
+      "terdeteksi": 8,
+      "kelas_tepat": 8,
+      "diblokir": 8
+    }
+  },
+  "uji_penyamaran": [
+    {
+      "alfa": 0.0,
+      "hasil": {
+        "PORT_SCAN": {
+          "terdeteksi": 1.0,
+          "diblokir": 1.0,
+          "ke_analis": 0.0
+        },
+        "BRUTE_FORCE": {
+          "terdeteksi": 1.0,
+          "diblokir": 1.0,
+          "ke_analis": 0.0
+        },
+        "EVASION_SLOW_RATE": {
+          "terdeteksi": 1.0,
+          "diblokir": 1.0,
+          "ke_analis": 0.0
+        }
+      }
+    },
+    {
+      "alfa": 0.25,
+      "hasil": {
+        "PORT_SCAN": {
+          "terdeteksi": 1.0,
+          "diblokir": 0.9938,
+          "ke_analis": 0.0062
+        },
+        "BRUTE_FORCE": {
+          "terdeteksi": 0.9984,
+          "diblokir": 0.9724,
+          "ke_analis": 0.026
+        },
+        "EVASION_SLOW_RATE": {
+          "terdeteksi": 0.8854,
+          "diblokir": 0.7666,
+          "ke_analis": 0.1188
+        }
+      }
+    },
+    {
+      "alfa": 0.5,
+      "hasil": {
+        "PORT_SCAN": {
+          "terdeteksi": 0.9478,
+          "diblokir": 0.7876,
+          "ke_analis": 0.1602
+        },
+        "BRUTE_FORCE": {
+          "terdeteksi": 0.9804,
+          "diblokir": 0.8822,
+          "ke_analis": 0.0982
+        },
+        "EVASION_SLOW_RATE": {
+          "terdeteksi": 0.5072,
+          "diblokir": 0.4362,
+          "ke_analis": 0.071
+        }
+      }
+    },
+    {
+      "alfa": 0.75,
+      "hasil": {
+        "PORT_SCAN": {
+          "terdeteksi": 0.5694,
+          "diblokir": 0.3302,
+          "ke_analis": 0.2392
+        },
+        "BRUTE_FORCE": {
+          "terdeteksi": 0.7686,
+          "diblokir": 0.5484,
+          "ke_analis": 0.2202
+        },
+        "EVASION_SLOW_RATE": {
+          "terdeteksi": 0.011,
+          "diblokir": 0.0,
+          "ke_analis": 0.011
+        }
+      }
+    }
+  ]
+}

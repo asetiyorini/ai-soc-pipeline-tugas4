@@ -1,0 +1,10 @@
+# Contoh log sintetis untuk diputar ulang. Format: key=value, satu event per baris.
+src=192.168.50.10 dst=10.0.0.10 rps=5.0 failed=0 ports=2 size=600 entropy=3.5
+src=192.168.50.11 dst=10.0.0.10 rps=3.2 failed=1 ports=1 size=720 entropy=3.9
+src=172.20.5.11 dst=10.0.0.10 rps=70 failed=1 ports=50 size=70 entropy=2.0
+src=172.20.5.11 dst=10.0.0.10 rps=82 failed=0 ports=64 size=60 entropy=1.8
+src=172.20.5.11 dst=10.0.0.10 rps=75 failed=1 ports=55 size=66 entropy=2.1
+src=172.20.5.12 dst=10.0.0.10 rps=45 failed=25 ports=1 size=280 entropy=5.6
+src=172.20.5.13 dst=10.0.0.10 rps=5 failed=5 ports=8 size=200 entropy=5.0
+src=172.20.5.20 dst=10.0.0.10 rps=7.4 failed=2 ports=7 size=151.8 entropy=5.1
+src=10.0.0.1 dst=10.0.0.10 rps=70 failed=1 ports=50 size=70 entropy=2.0

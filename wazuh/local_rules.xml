@@ -1,0 +1,37 @@
+<group name="ai_soc,">
+  <rule id="100100" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="integration">^ai-soc$</field>
+    <description>AI-SOC: $(prediction) dari $(src_ip_masked)</description>
+  </rule>
+
+  <rule id="100101" level="7">
+    <if_sid>100100</if_sid>
+    <field name="soar_action">^ESCALATE_HITL$</field>
+    <description>AI-SOC: perlu tinjauan analis, $(prediction) skor $(threat_score)</description>
+  </rule>
+
+  <rule id="100102" level="10">
+    <if_sid>100100</if_sid>
+    <field name="soar_action">^BLOCK_IP_FIREWALL$</field>
+    <field name="prediction">^PORT_SCAN$</field>
+    <description>AI-SOC: port scan diblokir, $(src_ip_masked)</description>
+    <mitre><id>T1046</id></mitre>
+  </rule>
+
+  <rule id="100103" level="10">
+    <if_sid>100100</if_sid>
+    <field name="soar_action">^BLOCK_IP_FIREWALL$</field>
+    <field name="prediction">^BRUTE_FORCE$</field>
+    <description>AI-SOC: brute force diblokir, $(src_ip_masked)</description>
+    <mitre><id>T1110</id></mitre>
+  </rule>
+
+  <rule id="100104" level="10">
+    <if_sid>100100</if_sid>
+    <field name="soar_action">^BLOCK_IP_FIREWALL$</field>
+    <field name="prediction">^EVASION_SLOW_RATE$</field>
+    <description>AI-SOC: brute force lambat diblokir, $(src_ip_masked)</description>
+    <mitre><id>T1110.001</id></mitre>
+  </rule>
+</group>
