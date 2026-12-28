@@ -1,4 +1,8 @@
-# AI-SOC Pipeline v2.4.0 (Tugas 4 PJ065)
+# AI-SOC Pipeline v2.4.0 (Tugas 4 PJ065 Cyber Security)
+
+S2 Informatika PJJ, Universitas Amikom Yogyakarta. Dosen: Melwin Syafrizal, S.Kom., M.Eng., Ph.D.
+
+Anggota: Jois Taludio (25.55.1821), Asih Setiyorini (25.55.1792)
 
 Prototipe deteksi dan pencegahan intrusi 5 lapisan. Untuk lab tertutup, bukan produksi.
 
@@ -55,4 +59,10 @@ Bawaan FIREWALL_MODE=simulasi: aturan hanya dicatat. Aturan dibatasi untuk 172.2
 ## Keterbatasan
 Data sintetis, iptables baru diuji di lab terisolasi, belum ada autentikasi.
 
-Video demo: (isi tautan)
+## Video demo
+Tautan: (menyusul, YouTube Unlisted)
+
+Isi video: arsitektur, repositori, penerapan Layer 1 sampai 5, red teaming 100 event, dan uji iptables.
+Layar disusun dari tangkapan otomatis dan keluaran asli di server uji (tanpa rekaman layar langsung).
+Uji iptables pada video dijalankan di Linux network namespace. Angka MTTD dan MTTR berbeda dari paper,
+yang memakai hasil GitHub Codespaces.
