@@ -61,6 +61,7 @@ Data sintetis, iptables baru diuji di lab terisolasi, belum ada autentikasi.
 
 ## Video demo
 Tautan: https://www.youtube.com/watch?v=hGb-OFUA9fA
+
 Isi video: arsitektur, repositori, penerapan Layer 1 sampai 5, red teaming 100 event, dan uji iptables.
 Layar disusun dari tangkapan otomatis dan keluaran asli di server uji (tanpa rekaman layar langsung).
 Uji iptables pada video dijalankan di Linux network namespace. Angka MTTD dan MTTR berbeda dari paper,
